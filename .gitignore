@@ -1,0 +1,7 @@
+# PyCharm project files
+.idea/
+*.iml
+
+# Python virtual environments
+venv/
+.venv/
